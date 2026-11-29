@@ -2,11 +2,11 @@
 
 ### *Colossus Security & Automation Framework*
 
-![Version](https://img.shields.io/badge/Version-2.8.2--Development-blue?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-2.8.2-blue?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-green?style=for-the-badge)
 ![Java](https://img.shields.io/badge/Java-21%2B-orange?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Platform-Paper/Purpur%201.21%2B-red?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-Active%20Development-brightgreen?style=for-the-badge)
+![Status](https://img.shields.io/badge/Status-Stable%20Release-brightgreen?style=for-the-badge)
 
 **SecureAutoSmartLocks (SASL)** is a Minecraft server-side protection plugin developed by **Protocol-S Development**.
 
@@ -38,7 +38,7 @@ Current implementation includes:
 - Hopper and hopper-minecart transfer security.
 - Memory-aware cache management and cleanup.
 
-**Version compatibility note:** The automation systems are considered most reliable from the **2.8.2+ development line** onward. Earlier versions are legacy implementations and may exhibit less reliable behavior.
+**Version compatibility note:** The automation systems use the **2.8.2 architecture** as their reliability baseline. Earlier versions contain legacy implementations and may exhibit less reliable behavior.
 
 [📖 Automation Systems Documentation](https://github.com/RunningArmy6/SecureAutoSmartLocks/wiki/Automation-Chain)
 
@@ -58,7 +58,7 @@ The current architecture includes:
 
 These components work alongside the main plugin architecture to support monitoring, recovery, maintenance, coordination and resource management.
 
-**Version compatibility note:** The current Core Engine implementation uses the **2.8.2+ development line** as its reliability baseline. Earlier versions may contain less mature implementations.
+**Version compatibility note:** The **2.8.2 Core Engine architecture** establishes the current reliability baseline. Earlier versions may contain less mature implementations.
 
 [📖 Core Engine Documentation](https://github.com/RunningArmy6/SecureAutoSmartLocks/wiki/Core-Engine)
 
@@ -110,8 +110,6 @@ SASL is officially distributed through **Modrinth** and **CurseForge**.
 | :--- | :--- |
 | **Modrinth** | [SecureAutoSmartLocks](https://modrinth.com/plugin/secureautosmartlocks) |
 | **CurseForge** | [SecureAutoSmartLocks](https://www.curseforge.com/minecraft/bukkit-plugins/secureautosmartlocks) |
-
-> **Development Status:** Version 2.8.2 is currently under development. The latest published version remains 2.8.1 until the next version is officially released through the distribution platforms.
 
 > **Distribution Policy:** GitHub is used for source code management and technical documentation. Official plugin binaries and version releases are distributed through Modrinth and CurseForge.
 
